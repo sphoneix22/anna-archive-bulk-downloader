@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies (CloakBrowser helper)
+node_modules/
+
+# Runtime state and personal data
+manifest.csv
+state.json
+resolved.json
+wishlist-resolved.csv
+wishlist-unresolved.csv
+search-debug.html
+cloak-progress.log
+*.aria2
+
+# Downloaded books
+anna-archive/
+*.epub
+*.pdf
+*.mobi
+*.azw3
+*.djvu
+
+# Logs and editor/OS cruft
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
