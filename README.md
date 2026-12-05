@@ -232,7 +232,7 @@ Running without `--libgen-only` or `--anna-only` uses both sources in order.
 ## Configuration
 
 Every default can be overridden with an environment variable, so the script
-does not need editing on another machine:
+does not need editing:
 
 | Variable | Meaning |
 | --- | --- |
