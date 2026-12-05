@@ -253,12 +253,21 @@ does not need editing on another machine:
 Defaults are platform-aware: the CloakBrowser profile uses the corresponding
 cache directory on macOS, Windows or Linux.
 
-## Using it on another machine
+## Installation
 
-The two script files are self-contained and do not require hardcoded paths.
+The two scripts are self-contained and have no hardcoded paths. Clone the
+repository, or copy both files into the same directory:
+
+```bash
+git clone https://github.com/sphoneix22/anna-archive-bulk-downloader.git
+cd anna-archive-bulk-downloader
+```
+
+Keep the two scripts together: the Python script loads
+`download-anna-cloak.mjs` from its own directory.
 
 1. Install Python 3.11+ and `curl`; add the optional tools you need.
-2. Put the manifest next to the script as `manifest.csv`, or set
+2. Put the manifest in the repository directory as `manifest.csv`, or set
    `ANNA_MANIFEST` / pass `--csv`. Alternatively pass `--wishlist` with titles,
    authors or ISBNs.
 3. Choose the destination with `--out` or `ANNA_OUT`.
